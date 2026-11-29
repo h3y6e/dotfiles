@@ -69,7 +69,7 @@ go = "1.27.4"
 hadolint = "2.15.1"
 hk = { version = "2.14.0", workflow = "release.yml" }
 imagemagick = "7.1.2_31"
-jactionlint = "2.6.0"
+jactionlint = "2.7.0"
 jj = "0.47.1"
 jq = "1.8.2"
 lazygit = "0.66.3"
