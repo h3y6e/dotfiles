@@ -44,7 +44,7 @@ aube = { version = "2.11.0", workflow = [
   "release.yml@refs/heads/main",
 ] }
 aws = { version = "2.42.5", symlink_bins = "true" }
-bat = "0.26.1"
+bat = "0.27.0"
 bun = "1.4.5"
 cargo-binstall = "1.28.0"
 chezmoi = "2.74.2"
