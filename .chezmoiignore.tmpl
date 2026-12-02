@@ -26,3 +26,11 @@ Library/
 AppData/
 Documents/
 {{ end }}
+
+{{- $mise := joinPath .chezmoi.destDir ".agents/skills/.mise-skills.json" }}
+{{- if stat $mise }}
+.agents/skills/.mise-skills.json
+{{-   range $name, $_ := (include $mise | fromJson).links }}
+.agents/skills/{{ $name }}
+{{-   end }}
+{{- end }}
