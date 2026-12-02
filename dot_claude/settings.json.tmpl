@@ -54,7 +54,7 @@
           },
           {
             "type": "command",
-            "command": "/bin/sh -c 'test \"$(git rev-parse --is-bare-repository 2>/dev/null)\" = true && { echo \"Use **orchestrating** skill.\"; git wt; } || true'",
+            "command": "/bin/sh -c 'test \"$(git rev-parse --is-bare-repository 2>/dev/null)\" = true && { echo \"Use **orchestrating** skill.\"; git wt; git show HEAD:AGENTS.md 2>/dev/null || git show HEAD:CLAUDE.md 2>/dev/null; } || true'",
             "timeout": 5
           }
         ]
