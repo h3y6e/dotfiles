@@ -72,7 +72,7 @@ imagemagick = "7.1.2_31"
 jactionlint = "2.7.0"
 jj = "0.47.1"
 jq = "1.8.2"
-lazygit = "0.66.3"
+lazygit = "0.67.0"
 lima = "2.3.0"
 "llama.cpp" = { version = "12919", prerelease = true, version_prefix = "b" }
 node = "26.14.0"
