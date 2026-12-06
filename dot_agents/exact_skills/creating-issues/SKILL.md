@@ -4,10 +4,11 @@ license: MIT
 metadata:
     author: h3y6e
     github-path: skills/creating-issues
-    github-ref: refs/tags/v2026.11.11
+    github-ref: refs/tags/v2026.12.0
     github-repo: https://github.com/h3y6e/agent-skills
-    github-tree-sha: 36cf7573b1bc34e48a30105eb51f92b65e92f82d
-    version: 2026.11.11
+    github-repo-id: "1215643444"
+    github-tree-sha: 8d82aae41f9fc43d7ff23de541b4a6cb2b8c8679
+    version: 2026.12.0
 name: creating-issues
 ---
 # Creating Issues
