@@ -74,7 +74,7 @@ jj = "0.48.0"
 jq = "1.8.2"
 lazygit = "0.67.0"
 lima = "2.3.0"
-"llama.cpp" = { version = "13004", prerelease = true, version_prefix = "b" }
+"llama.cpp" = { version = "13006", prerelease = true, version_prefix = "b" }
 node = "26.14.0"
 "npm:npm-check" = "6.0.1"
 "npm:sfw" = "2.0.6"
