@@ -6,10 +6,11 @@ license: MIT
 metadata:
     author: h3y6e
     github-path: skills/fuck
-    github-ref: refs/tags/v2026.11.11
+    github-ref: refs/tags/v2026.12.0
     github-repo: https://github.com/h3y6e/agent-skills
-    github-tree-sha: 9a373fbb0eebca8811ba30a7c112bf6de365debe
-    version: 2026.11.11
+    github-repo-id: "1215643444"
+    github-tree-sha: 848b86e8bf1c3621ebae7222d070f8e9032ea23d
+    version: 2026.12.0
 name: fuck
 ---
 # fuck
