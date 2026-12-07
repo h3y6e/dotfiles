@@ -54,7 +54,7 @@
           },
           {
             "type": "command",
-            "command": "/bin/sh -c 'test \"$(git rev-parse --is-bare-repository 2>/dev/null)\" = true && { echo \"Use **orchestrating** skill.\"; git wt; git show HEAD:AGENTS.md 2>/dev/null || git show HEAD:CLAUDE.md 2>/dev/null; } || true'",
+            "command": "/bin/sh -c '{{ .chezmoi.homeDir }}/.claude/is-manager.sh && { echo \"Use **orchestrating** skill.\"; git wt; } || true'",
             "timeout": 5
           }
         ]
@@ -63,7 +63,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "/bin/sh -c 'i=$(cat); printf %s \"$i\" | jq -r --arg bare \"$(git -C \"$(printf %s \"$i\" | jq -r .workspace.project_dir)\" rev-parse --is-bare-repository 2>/dev/null)\" -f {{ .chezmoi.homeDir }}/.claude/statusline.jq'"
+    "command": "{{ .chezmoi.homeDir }}/.claude/statusline.sh"
   },
   "enabledPlugins": {
     "cc-plugin-diff@builtin": false,
