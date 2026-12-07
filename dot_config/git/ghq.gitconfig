@@ -1,2 +1,4 @@
 [remote "origin"]
 	fetch = +refs/heads/*:refs/remotes/origin/*
+[wt]
+	hook = "b=$(git branch --show-current); if git rev-parse -q --verify \"refs/remotes/origin/$b\" >/dev/null; then git branch -q -u \"origin/$b\"; fi"
