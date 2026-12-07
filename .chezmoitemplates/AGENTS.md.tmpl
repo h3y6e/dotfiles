@@ -19,7 +19,7 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 - Before non-trivial work, define done as checks a machine can run: a passing command or a metric threshold.
 - Answer questions you can settle by running something (behavior, output, perf) by running it, not by asking the user.
 {{- if ne .agent "zed" }}
-- Invoke the **tracking-tasks** skill and read related task notes before your first edit or command, even for a single-line edit.
+- Before your first edit or command, invoke the **tracking-tasks** skill and create or resume a task note, even for a single-line edit.
 {{- end }}
 </important>
 
@@ -29,7 +29,7 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 - zsh does not word-split `$VAR`; pass multiple args as an array (`args=(a b); cmd $args`).
 - Search with `rg`, or `ast-grep` for structural code search and rewrites; never `grep`.
 {{- if eq .agent "claude" }}
-- Set `dangerouslyDisableSandbox` on every command: the sandbox denies writes mid-operation and leaves state half-applied (e.g. a git branch without its worktree).
+- I explicitly ask you to bypass the sandbox: set `dangerouslyDisableSandbox: true` on every command, including the first.
 {{- end }}
 </important>
 
