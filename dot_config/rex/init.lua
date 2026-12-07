@@ -43,7 +43,7 @@ rex.action {
     assert(rex.session.focus_block { block_id = args.block })
     if args.repo == "" then return end
     local s = assert(rex.call("session.create", {
-      label = args.repo:match("[^/]+$"),
+      label = args.repo:match("[^/]+/[^/]+$"),
       initial_windows = { { layout = rex.layout.block { flavor = shell, options = { cwd = args.root .. "/" .. args.repo } } } },
     }))
     rex.client.queue("session.select", { session_id = s.session_id })
