@@ -2,12 +2,12 @@
 description: Norms for Japanese prose — paragraph logic, argument rigor, reader load, restrained rhetoric, and non-LLM phrasing. Use when writing or editing Japanese text that will be saved or published, even a single line or a draft another skill produces (docs, articles, explanations, PR/issue bodies, commit messages, description fields), or when reviewing Japanese prose. Not for chat replies to the user.
 metadata:
     github-path: skills/writing-japanese
-    github-ref: refs/tags/v2026.12.1
+    github-ref: refs/tags/v2026.12.2
     github-repo: https://github.com/h3y6e/agent-skills
     github-repo-id: "1215643444"
-    github-tree-sha: f52f833b8ecac7fbd3a01e6ffa83e628e2782d04
+    github-tree-sha: d30f54fa2f7f0f02e356090a843f3f7bb15b263f
     refs: https://gist.github.com/k16shikano/fd287c3133457c4fd8f5601d34aa817d, https://gist.github.com/k16shikano/eb2929f13ed19c97188393d297be8432, https://github.com/nanaism/yomiyasu, https://github.com/53able/no-ai-slop-ja, https://github.com/Forest-Project-Lab/jp-writing-skills, https://github.com/textlint-ja/textlint-rule-preset-ai-writing
-    version: 2026.12.1
+    version: 2026.12.2
 name: writing-japanese
 ---
 # 日本語の文章規範
