@@ -4,12 +4,12 @@ license: MIT
 metadata:
     author: h3y6e
     github-path: skills/no-comments
-    github-ref: refs/tags/v2026.12.1
+    github-ref: refs/tags/v2026.12.2
     github-repo: https://github.com/h3y6e/agent-skills
     github-repo-id: "1215643444"
-    github-tree-sha: beaaec93a38e32815a0fcc7be21fd002dc7c8c68
+    github-tree-sha: 700bd6ca26eb32ed4dab7d9288a482a30680de48
     refs: https://github.com/cursor/plugins/blob/032be146865d973682535de75f2287da438550bf/pstack/skills/no-comments/SKILL.md
-    version: 2026.12.1
+    version: 2026.12.2
 name: no-comments
 ---
 # No Comments

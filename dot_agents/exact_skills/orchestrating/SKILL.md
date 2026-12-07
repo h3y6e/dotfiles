@@ -1,20 +1,20 @@
 ---
 compatibility: Requires git, git-wt, gh, jq, and rex.
-description: Runs and tracks one worker per worktree in Rex. Use when started in a bare repository.
+description: Runs and tracks one worker per worktree in Rex. Use when started in the default branch's worktree of a bare repository.
 license: MIT
 metadata:
     author: h3y6e
     github-path: skills/orchestrating
-    github-ref: refs/tags/v2026.12.1
+    github-ref: refs/tags/v2026.12.2
     github-repo: https://github.com/h3y6e/agent-skills
     github-repo-id: "1215643444"
-    github-tree-sha: ea87aea37f36f9d13551811ae2e272484984ef13
-    version: 2026.12.1
+    github-tree-sha: 0aa787a1e177378a81d371f5cd4f7b0bb721a7bd
+    version: 2026.12.2
 name: orchestrating
 ---
 # Orchestrating
 
-Settle the direction with the user by discussion; the user approves outward actions. You, the manager, own every other decision: answer workers' questions, choose between options, and correct course yourself, then report what you decided and why. Bring the user only what needs them: direction, approvals the brief reserves, and facts only they know. You never edit code, rebase, resolve conflicts, or revert; a worker does. Each worker carries out one brief in its own Rex block, gets no rules for being managed, and the user may talk to it directly. Rex's sidebar lists windows by label: one worker per window, yours first, labelled via `rex window rename manager`. The sidebar and `git wt` are the list of open briefs, not your conversation history.
+Settle the direction with the user by discussion; the user approves outward actions. You, the manager, own every other decision: answer workers' questions, choose between options, and correct course yourself, then report what you decided and why. Bring the user only what needs them: direction, approvals the brief reserves, and facts only they know. You run in the default branch's worktree so its AGENTS.md, skills, and code are current: `git pull` at start and after each merge. You never edit code, rebase, resolve conflicts, or revert; a worker does. Each worker carries out one brief in its own Rex block, gets no rules for being managed, and the user may talk to it directly. Rex's sidebar lists windows by label: one worker per window, yours first, labelled via `rex window rename manager`. The sidebar and `git wt` are the list of open briefs, not your conversation history.
 
 ## Start a Worker
 
@@ -34,7 +34,7 @@ On each event, read `rex capture -b <branch>` or `gh pr view`. Write nothing to 
 
 `done` means the worker is free, not finished; the `shipping` skill defines when its PR is finished. Check its commits' `decision` and `rejected` lines and PR diff against the agreed design and API: judge each departure yourself, and raise it with the user only when it changes the direction. Judge whether the acceptance criteria are met from the PR's `## Evidence`, not the worker's report, and send the worker back when evidence is missing. Mark a PR ready or merge it only when the user has handed you that decision.
 
-After a merge: stack rebase, `git wt -d <branch>`, `rex window close <branch>`, and readying the next PR. Handle later failures, conflicts, or reviews. Progress for the user lists only open briefs, grouped by what each waits on: the user, someone else, or a worker.
+After a merge: `git pull`, stack rebase, `git wt -d <branch>`, `rex window close <branch>`, and readying the next PR. Handle later failures, conflicts, or reviews. Progress for the user lists only open briefs, grouped by what each waits on: the user, someone else, or a worker.
 
 ## Instructions
 
