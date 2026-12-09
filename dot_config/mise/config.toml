@@ -73,7 +73,7 @@ jactionlint = "2.7.1"
 jj = "0.48.0"
 jq = "1.8.2"
 lazygit = "0.67.0"
-lima = "2.3.0"
+lima = "2.3.1"
 "llama.cpp" = { version = "13043", prerelease = true, version_prefix = "b" }
 node = "26.14.0"
 "npm:npm-check" = "6.0.1"
