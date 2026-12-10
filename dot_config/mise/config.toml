@@ -43,7 +43,7 @@ aube = { version = "2.11.3", workflow = [
   "release-plz.yml@refs/heads/main",
   "release.yml@refs/heads/main",
 ] }
-aws = { version = "2.43.3", symlink_bins = "true" }
+aws = { version = "2.43.4", symlink_bins = "true" }
 bat = "0.27.0"
 bun = "1.4.5"
 cargo-binstall = "1.29.0"
