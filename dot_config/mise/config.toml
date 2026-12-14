@@ -38,7 +38,7 @@ agent-browser = "0.45.0"
 "aqua:vercel-labs/agent-desktop" = "1.4.1"
 "aqua:k1LoW/git-wt" = "0.30.0"
 "aqua:ymtdzzz/otel-tui" = "0.7.6"
-ast-grep = "0.51.3"
+ast-grep = "0.51.4"
 aube = { version = "2.11.3", workflow = [
   "release-plz.yml@refs/heads/main",
   "release.yml@refs/heads/main",
