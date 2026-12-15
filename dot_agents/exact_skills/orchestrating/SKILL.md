@@ -5,11 +5,11 @@ license: MIT
 metadata:
     author: h3y6e
     github-path: skills/orchestrating
-    github-ref: refs/tags/v2026.12.2
+    github-ref: refs/tags/v2026.12.3
     github-repo: https://github.com/h3y6e/agent-skills
     github-repo-id: "1215643444"
-    github-tree-sha: 0aa787a1e177378a81d371f5cd4f7b0bb721a7bd
-    version: 2026.12.2
+    github-tree-sha: c0c8ef7e74d2cc88642b2d753a6fc822dee503a9
+    version: 2026.12.3
 name: orchestrating
 ---
 # Orchestrating
