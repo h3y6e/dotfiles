@@ -5,10 +5,10 @@ description: |-
     DO NOT trigger for: backend (SQL, ORMs, API routes), infra/scripts (CI/CD, Docker, Actions, Python/Go, Git), or tooling/trivial (Vite, tsconfig, ESLint, tests, copy/renames, 3P docs), etc.
 metadata:
     github-path: skills/modern-web-guidance
-    github-ref: refs/tags/v1.0.4
+    github-ref: refs/tags/v1.0.5
     github-repo: https://github.com/GoogleChrome/modern-web-guidance
     github-repo-id: "1189825116"
-    github-tree-sha: ab1fd09aa5c32e4d395b4cedd2a6660d06caf098
+    github-tree-sha: 2b24eced9111ad682a74731e01e22ea9f4d939d7
 name: modern-web-guidance
 ---
 # Modern Web Guidance
