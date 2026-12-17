@@ -4,12 +4,12 @@ license: MIT
 metadata:
     author: h3y6e
     github-path: skills/receiving-code-review
-    github-ref: refs/tags/v2026.12.3
+    github-ref: refs/tags/v2026.12.4
     github-repo: https://github.com/h3y6e/agent-skills
     github-repo-id: "1215643444"
-    github-tree-sha: 577a80467570729cb5b8bf4f345410c19ab2a1a1
+    github-tree-sha: def652616d4831ad0898ada7eacff8abdae2af32
     refs: https://github.com/obra/superpowers/tree/v6.2.0/skills/receiving-code-review
-    version: 2026.12.3
+    version: 2026.12.4
 name: receiving-code-review
 ---
 # Receiving Code Review
