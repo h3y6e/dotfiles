@@ -6,11 +6,11 @@ license: MIT
 metadata:
     author: h3y6e
     github-path: skills/tracking-tasks
-    github-ref: refs/tags/v2026.12.3
+    github-ref: refs/tags/v2026.12.4
     github-repo: https://github.com/h3y6e/agent-skills
     github-repo-id: "1215643444"
-    github-tree-sha: 390efdebfd3acbf7d06a881dabac1417ab1c2492
-    version: 2026.12.3
+    github-tree-sha: 2411c5efa41205f35cb1d9e61623a4856a81f5f5
+    version: 2026.12.4
 name: tracking-tasks
 ---
 # Tracking Tasks
