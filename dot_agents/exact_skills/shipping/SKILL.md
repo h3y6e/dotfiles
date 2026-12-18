@@ -5,11 +5,11 @@ license: MIT
 metadata:
     author: h3y6e
     github-path: skills/shipping
-    github-ref: refs/tags/v2026.12.4
+    github-ref: refs/tags/v2026.12.5
     github-repo: https://github.com/h3y6e/agent-skills
     github-repo-id: "1215643444"
-    github-tree-sha: e336b1e555f451773205b87da4d4d89d1933d770
-    version: 2026.12.4
+    github-tree-sha: 2dc715a719c98e99407f836abf1a2d7ca424a09c
+    version: 2026.12.5
 name: shipping
 ---
 # Shipping

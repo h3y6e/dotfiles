@@ -21,7 +21,7 @@ listen() (
             return
           }
           case $line in
-            *review.submitted*) echo "$1 review $pr" ;;
+            *review.submitted*) [ "$(gh pr view "$2" --json reviews --jq '.reviews[-1].author.login')" = "$(gh api user --jq .login)" ] || echo "$1 review $pr" ;;
             *merge_conflict*) pr="${pr%% *} CONFLICTING" ;;
           esac
           case $pr in *" OPEN" | "${last-}") ;; *) echo "$1 pr $pr" ;; esac
@@ -33,7 +33,12 @@ listen() (
             ;;
           esac
           ;;
-        "Listening for events." | "Listening for events on a new subscription." | "Event stream "*", reconnecting"* | "Subscription "*", creating it again." | hint:* | " "*) ;;
+        "Listening for events." | "Listening for events on a new subscription.") down= ;;
+        "Could not "*", retrying: "*)
+          [ -n "${down-}" ] || echo "$1 $line"
+          down=1
+          ;;
+        "Event stream "*", reconnecting"* | "Subscription "*", creating it again." | hint:* | " "*) ;;
         *) echo "$1 $line" ;;
       esac
     done <"$3"
@@ -46,7 +51,7 @@ current() { rex block call -b "$1" program_status | jq -r '.records[] | select(.
 pr() {
   cwd=$(rex block call -b "$1" process 2>/dev/null | jq -r '.child.cwd // empty')
   [ -n "$cwd" ] || return 0
-  url=$(cd "$cwd" && gh pr view "$2" --json url --jq .url 2>/dev/null) || return 0
+  url=$(cd "$cwd" && gh pr view --json url --jq .url 2>/dev/null) || return 0
   fifo="$seen/$(echo "$url" | tr / _)"
   [ -p "$fifo" ] && return 0
   mkfifo "$fifo"
