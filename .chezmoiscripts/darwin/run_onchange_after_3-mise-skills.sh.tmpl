@@ -1,9 +1,0 @@
-#!/bin/bash
-# vim: set ft=bash:
-# skills sync trigger: {{ include "dot_config/mise/config.toml" | sha256sum }}
-
-set -Eeufo pipefail
-
-export PATH="${HOME}/.local/bin:${PATH}"
-
-mise skills sync -g

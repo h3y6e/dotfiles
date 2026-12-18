@@ -7,3 +7,4 @@ export PATH="${HOME}/.local/bin:${PATH}"
 mise upgrade
 mise bootstrap packages upgrade --yes
 mise x -- sheldon lock --update
+mise skills sync -g

@@ -99,3 +99,15 @@ usage = "7.6.0"
 uv = "0.13.16"
 xcodes = "2.2.1"
 yq = "4.55.1"
+
+[skills]
+creating-issues = { source = "github:h3y6e/agent-skills" }
+fuck = { source = "github:h3y6e/agent-skills" }
+no-comments = { source = "github:h3y6e/agent-skills" }
+orchestrating = { source = "github:h3y6e/agent-skills" }
+receiving-code-review = { source = "github:h3y6e/agent-skills" }
+shipping = { source = "github:h3y6e/agent-skills" }
+tracking-tasks = { source = "github:h3y6e/agent-skills" }
+writing-japanese = { source = "github:h3y6e/agent-skills" }
+modern-web-guidance = { source = "github:GoogleChrome/modern-web-guidance" }
+security-audit = { source = "github:cloudflare/security-audit-skill" }
