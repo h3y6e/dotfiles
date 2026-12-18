@@ -1,82 +1,12 @@
 # vim: set ft=toml:
 #:schema https://developers.openai.com/codex/config-schema.json
 
-approval_policy = "on-request"
 approvals_reviewer = "auto_review"
-default_permissions = "custom"
-file_opener = "none"
-hide_agent_reasoning = false
-model = "gpt-6.2-sol"
-model_provider = "openai"
-model_reasoning_effort = "medium"
-model_reasoning_summary = "concise"
-model_verbosity = "low"
-plan_mode_reasoning_effort = "xhigh"
-sandbox_mode = "workspace-write"
-suppress_unstable_features_warning = true
 web_search = "live"
-
-[features]
-apply_patch_streaming_events = true
-apps = false
-default_mode_request_user_input = true
-enable_mcp_apps = true
-exec_permission_approvals = true
-hooks = false
-memories = true
-prevent_idle_sleep = true
-request_permissions_tool = true
-
-[skills.bundled]
-enabled = false
-
-[agents]
-max_concurrent_threads_per_session = 10
-
-[mcp_servers.context7]
-url = "https://mcp.context7.com/mcp"
-{{- if not .ephemeral }}
-http_headers = { "CONTEXT7_API_KEY" = "{{ onepasswordRead "op://env/context7/api-key" }}" }
-{{- end }}
-
-[mcp_servers.figma]
-url = "http://127.0.0.1:3845/mcp"
-enabled = false
-
-[mcp_servers.gh_grep]
-url = "https://mcp.grep.app"
-
-[projects."{{ .chezmoi.workingTree }}"]
-trust_level = "trusted"
-
-{{- if lookPath "ghq" }}
-{{- range (output "ghq" "list" "-p" | splitList "\n") }}
-{{- if ne . "" }}
-
-[projects."{{ . }}"]
-trust_level = "trusted"
-{{- end }}
-{{- end }}
-{{- end }}
-
-[permissions.custom]
-extends = ":workspace"
-
-[permissions.custom.workspace_roots]
-"{{ .chezmoi.homeDir }}" = true
-
-[permissions.custom.filesystem.":workspace_roots"]
-".git/**" = "write"
-".git/hooks/**" = "read"
-
-[permissions.custom.network]
-enabled = true
-dangerously_allow_all_unix_sockets = true
-
-[shell_environment_policy]
-ignore_default_excludes = true
-inherit = "all"
+model = "gpt-6.3-astra"
+model_reasoning_effort = "low"
 
 [tui]
-status_line = ["model-with-reasoning", "current-dir", "git-branch", "pull-request-number", "branch-changes", "run-state", "context-remaining", "task-progress"]
-terminal_title = ["activity", "project-name", "git-branch", "task-progress"]
+mouse_scroll_speed = 1.5
+status_line = ["model-with-reasoning", "current-dir", "thread-name", "git-branch", "pull-request-number", "branch-changes", "context-remaining", "five-hour-limit", "weekly-limit"]
+screen_reader_detection_done = true
