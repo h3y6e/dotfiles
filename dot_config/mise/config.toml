@@ -73,7 +73,7 @@ jj = "0.48.0"
 jq = "1.8.2"
 lazygit = "0.68.0"
 lima = "2.3.1"
-"llama.cpp" = { version = "13375", prerelease = true, version_prefix = "b" }
+"llama.cpp" = { version = "13408", prerelease = true, version_prefix = "b" }
 node = "26.15.1"
 "npm:agent-browser" = "0.45.1"
 "npm:npm-check" = "6.0.1"
