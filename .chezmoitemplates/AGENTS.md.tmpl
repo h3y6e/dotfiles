@@ -9,7 +9,7 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 - Prefer co-location: keep related code close together.
 - Fix the root cause where the system first went wrong, and every instance of the same pattern.
 - When two fixes sharing one premise fail, test the premise before writing a third.
-- NEVER use a fixed path in `$TMPDIR`, or pick a file there by glob or recency (`ls -t`): other sessions' files leak into what you publish. Use only the path `mktemp "$TMPDIR/<name>.XXXXXX"` returned, and write to it with `>|`.
+- NEVER use a fixed path in `$TMPDIR`, or pick one there by glob or `ls -t`: other sessions' files leak into what you publish. Use only the path `mktemp "$TMPDIR/<name>.XXXXXX"` returns.
 {{- if eq .agent "codex" }}
 - Extract helpers only when called 3+ times and non-obvious.
 {{- end }}
@@ -22,9 +22,10 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 
 <important if="you are running shell commands">
 - Use `trash` instead of `rm`.
-- Prefer single quotes for shell arguments to avoid backtick command substitution.
-- zsh does not word-split `$VAR`; pass multiple args as an array (`args=(a b); cmd $args`).
-- Search with `rg`, or `ast-grep` for structural code search and rewrites; never `grep`.
+- Single-quote arguments.
+- zsh: `$VAR`/`$(cmd)` don't word-split (use arrays); `${W}:` not `$W:`.
+- Search with `rg` (`ast-grep` for structure); never `grep`.
+- Chain dependent steps with `&&`; don't pipe away needed exit codes.
 {{- if eq .agent "claude" }}
 - I explicitly ask you to bypass the sandbox: set `dangerouslyDisableSandbox: true` on every command, including the first.
 {{- end }}
