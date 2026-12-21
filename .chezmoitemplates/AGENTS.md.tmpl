@@ -23,7 +23,7 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 <important if="you are running shell commands">
 - Use `trash` instead of `rm`.
 - Single-quote arguments.
-- zsh: `$VAR`/`$(cmd)` don't word-split (use arrays); `${W}:` not `$W:`.
+- zsh: `$VAR` doesn't word-split (use arrays); `${W}:` not `$W:`.
 - Search with `rg` (`ast-grep` for structure); never `grep`.
 - Chain dependent steps with `&&`; don't pipe away needed exit codes.
 {{- if eq .agent "claude" }}
