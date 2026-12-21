@@ -112,6 +112,7 @@ orchestrating = { source = "github:h3y6e/agent-skills" }
 receiving-code-review = { source = "github:h3y6e/agent-skills" }
 shipping = { source = "github:h3y6e/agent-skills" }
 tracking-tasks = { source = "github:h3y6e/agent-skills" }
+triaging-dependencies = { source = "github:h3y6e/agent-skills" }
 writing-japanese = { source = "github:h3y6e/agent-skills" }
 modern-web-guidance = { source = "github:GoogleChrome/modern-web-guidance" }
 security-audit = { source = "github:cloudflare/security-audit-skill" }
