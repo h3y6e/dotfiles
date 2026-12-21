@@ -23,6 +23,15 @@
   data = "{{ .chezmoi.homeDir }}/.local/share"
   state = "{{ .chezmoi.homeDir }}/.local/state"
 
+{{ if not $ephemeral -}}
+{{   range onepasswordRead "op://env/accounts/notesPlain" | fromYaml -}}
+[[data.accounts]]
+  email = {{ .email | quote }}
+  x = {{ index (splitList "@" .email) 1 | trunc 1 | quote }}
+  orgs = {{ get . "orgs" | default list | toJson }}
+
+{{   end -}}
+{{ end -}}
 [onepassword]
   cache = true
 
