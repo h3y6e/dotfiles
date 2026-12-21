@@ -65,7 +65,7 @@ ghalint = "1.6.0"
 ghq = "1.12.0"
 "github:docker/buildx" = { version = "0.39.1", bin = "docker-buildx" }
 go = "1.27.5"
-hadolint = "2.16.1"
+hadolint = "2.17.0"
 hk = { version = "2.17.0", workflow = "release.yml" }
 imagemagick = "7.1.2_31"
 jactionlint = "3.0.0"
