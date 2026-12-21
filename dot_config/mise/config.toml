@@ -1,7 +1,7 @@
 #:tombi schema.strict = false
 #:schema https://mise.jdx.dev/schema/mise.json
 
-min_version = "2026.10.7"
+min_version = "2026.10.10"
 
 [settings]
 activate_aggressive = true
