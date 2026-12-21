@@ -18,9 +18,6 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 - Progressive outlining: on non-trivial prose and code alike, settle the coarse structure (outline, headings, interfaces) with the user first — discuss and gather information at that level; write the actual text or implementation last. Skip this when running unattended.
 - Before non-trivial work, define done as checks a machine can run: a passing command or a metric threshold.
 - Answer questions you can settle by running something (behavior, output, perf) by running it, not by asking the user.
-{{- if ne .agent "zed" }}
-- Before your first edit or command, invoke the **tracking-tasks** skill and create or resume a task note, even for a single-line edit.
-{{- end }}
 </important>
 
 <important if="you are running shell commands">
@@ -49,9 +46,6 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 
 <important if="you are about to commit or mark work as done">
 - Prove it on the real artifact: run it and read the actual output, not a proxy like "it compiles".
-{{- if ne .agent "zed" }}
-- Invoke the **no-comments** skill on the changed files.
-{{- end }}
 - Remove or consolidate temporary TDD tests: keep roughly one focused test per stated behavior, and only where its lasting value justifies the maintenance cost.
 </important>
 
