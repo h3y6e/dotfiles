@@ -7,6 +7,14 @@ export default {
     hideIcon: true,
   },
   handlers: [
+{{- if not .ephemeral }}
+{{-   range rest .accounts }}
+    {
+      match: (url) => url.searchParams.get("authuser") === {{ .email | toJson }},
+      browser: { name: "Google Chrome", profile: {{ .email | toJson }} },
+    },
+{{-   end }}
+{{- end }}
     {
       match: ["google.com/*", "*.google.com/*", "forms.gle/*"],
       browser: "Google Chrome",

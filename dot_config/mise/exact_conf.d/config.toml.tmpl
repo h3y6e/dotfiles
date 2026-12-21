@@ -9,3 +9,12 @@ trusted_config_paths = ["{{ .chezmoi.workingTree }}", "{{ .chezmoi.homeDir }}/gh
 {{- if .work }}
 "npm:@krayinc/docbase-cli" = "latest"
 {{- end }}
+{{- if not .ephemeral }}
+
+[env]
+CLAUDE_CONFIG_DIR = "{% set c = cwd ~ '/' %}
+{{- range rest .accounts }}
+{{-   $x := .x }}
+{{-   range .orgs }}{% if '{{ $.chezmoi.homeDir }}/ghq/github.com/{{ . }}/' in c %}{{ $.chezmoi.homeDir }}/.claude-{{ $x }}{% endif %}{{ end }}
+{{- end }}"
+{{- end }}
