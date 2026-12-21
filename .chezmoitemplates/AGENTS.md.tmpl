@@ -30,8 +30,9 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 {{- end }}
 </important>
 
-<important if="you are browsing, testing, or interacting with web pages">
+<important if="you are using a web page, especially one behind a login">
 - Use `agent-browser`; run `agent-browser skills get core` first.
+- On a login wall, reopen with `--headed --session <site> --restore` and have the user log in; reuse that session.
 </important>
 
 <important if="you are adding or updating dependencies">
