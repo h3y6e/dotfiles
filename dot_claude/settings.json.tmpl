@@ -49,6 +49,11 @@
         "hooks": [
           {
             "type": "command",
+            "command": "/bin/sh -c 'd=\"/tmp/claude/wt-$(printf %s \"$CLAUDE_PROJECT_DIR\" | shasum | cut -c1-8)\"; mkdir -p \"$d\" && echo \"export TMPDIR=$d\" >> \"$CLAUDE_ENV_FILE\"'",
+            "timeout": 5
+          },
+          {
+            "type": "command",
             "command": "/bin/sh -c 'rex __internal session-start --agent claude --feature-session-naming=false 2>/dev/null || true'",
             "timeout": 5
           },

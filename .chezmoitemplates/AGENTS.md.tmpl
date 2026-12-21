@@ -9,7 +9,7 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 - Prefer co-location: keep related code close together.
 - Fix the root cause where the system first went wrong, and every instance of the same pattern.
 - When two fixes sharing one premise fail, test the premise before writing a third.
-- NEVER write to a fixed path in `$TMPDIR`: other sessions overwrite it and leak their content into what you publish. Always use `mktemp "$TMPDIR/<name>.XXXXXX"` and write to it with `>|`.
+- NEVER use a fixed path in `$TMPDIR`, or pick a file there by glob or recency (`ls -t`): other sessions' files leak into what you publish. Use only the path `mktemp "$TMPDIR/<name>.XXXXXX"` returned, and write to it with `>|`.
 {{- if eq .agent "codex" }}
 - Extract helpers only when called 3+ times and non-obvious.
 {{- end }}
