@@ -11,10 +11,6 @@ fi
 
 while [[ -z "$(op account list)" ]]; do
   open /Applications/1Password.app
-  cat >&2 <<'EOF'
-1. Sign in to 1Password and turn on Settings > Developer > Integrate with 1Password CLI.
-2. Allow this terminal to access 1Password data in System Settings > Privacy & Security > Files & Folders.
-Then press Enter.
-EOF
+  echo 'Turn on "Integrate with 1Password CLI" in 1Password > Settings > Developer and 1Password in System Settings > Files & Folders, then press Enter.' >&2
   read -r </dev/tty
 done
