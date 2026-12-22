@@ -1,0 +1,8 @@
+{{- $accounts := list }}
+{{- if not .ephemeral }}
+{{-   range $email, $field := onepasswordItemFields "accounts" "env" }}
+{{-     $x := index (splitList "@" $email) 1 | trunc 1 }}
+{{-     $accounts = append $accounts (dict "email" $email "x" $x "orgs" (splitList " " $field.value)) }}
+{{-   end }}
+{{- end }}
+{{- $accounts | toJson -}}
