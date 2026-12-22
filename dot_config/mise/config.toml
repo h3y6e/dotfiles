@@ -51,7 +51,7 @@ aube = { version = "2.13.0", workflow = [
 aws = { version = "2.44.5", symlink_bins = "true" }
 bat = "0.27.0"
 bun = "1.5.0"
-cargo-binstall = "1.30.0"
+cargo-binstall = "1.31.0"
 chezmoi = "2.75.0"
 claude-code = "2.1.354"
 codex = "0.179.0"
