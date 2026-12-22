@@ -11,6 +11,7 @@ experimental = true
 install_layout = "identity"
 lockfile = true
 minimum_release_age = "2d"
+minimum_release_age_excludes = ["github:h3y6e/agent-skills"]
 npm.package_manager = "aube"
 pin = true
 pypi.uvx = true
