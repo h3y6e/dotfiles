@@ -23,6 +23,11 @@
   data = "{{ .chezmoi.homeDir }}/.local/share"
   state = "{{ .chezmoi.homeDir }}/.local/state"
 
+{{ if and (eq .chezmoi.os "darwin") (not $ephemeral) -}}
+[hooks.read-source-state.pre]
+  command = "{{ .chezmoi.sourceDir }}/.install-op.sh"
+
+{{ end -}}
 [onepassword]
   cache = true
 

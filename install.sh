@@ -92,6 +92,7 @@ install() {
 
   if [[ "$(uname)" == "Darwin" ]]; then
     "${mise}" bootstrap macos command-line-tools apply
+    export PATH="/opt/homebrew/bin:${PATH}"
   fi
 
   info "Installing dotfiles..."
