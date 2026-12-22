@@ -18,6 +18,6 @@ grep -qF "$(cut -d' ' -f2 "$key.pub")" < <("$gh" api users/h3y6e/ssh_signing_key
 
 if ! grep -q "$scope" < <("$gh" auth status 2>&1); then
   "$gh" auth refresh -h github.com -s "$scope" </dev/tty || "$gh" auth login -h github.com -s "$scope" --web </dev/tty
-  trap '"$gh" auth refresh -h github.com -r "$scope" </dev/tty || true' EXIT
+  trap '"$gh" auth refresh -h github.com -r "$scope" </dev/tty' EXIT
 fi
 "$gh" ssh-key add "$key.pub" --type signing
