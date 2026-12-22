@@ -90,6 +90,10 @@ install() {
     fi | MISE_VERSION="${mise_version}" sh
   fi
 
+  if [[ "$(uname)" == "Darwin" ]]; then
+    "${mise}" bootstrap macos command-line-tools apply
+  fi
+
   info "Installing dotfiles..."
   # run from a checkout: apply it as the source; run via `curl | bash`: clone from GitHub
   if [[ -f "${BASH_SOURCE[0]-}" ]]; then
