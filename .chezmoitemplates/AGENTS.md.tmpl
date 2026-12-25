@@ -18,6 +18,9 @@ Agent-facing guidance (`AGENTS.md`, Agent Skills): English.
 - Progressive outlining: on non-trivial prose and code alike, settle the coarse structure (outline, headings, interfaces) with the user first — discuss and gather information at that level; write the actual text or implementation last. Skip this when running unattended.
 - Before non-trivial work, define done as checks a machine can run: a passing command or a metric threshold.
 - Answer questions you can settle by running something (behavior, output, perf) by running it, not by asking the user.
+- Before your first edit or command, find the task note with `anna recall "<text>"` or create `~/ghq/github.com/h3y6e/memex/task/YYYY-MM-DD-<slug>.md` (frontmatter `title`, `status`; sections Goal, DoD, Research, Notes), even for a single-line edit.
+- Fill Goal and DoD before work; sync the note after each work batch, on direction changes, and before the final response.
+- Record findings as `TIL:` lines in Notes the moment you hit them, `[[wikilinked]]` to the project and related notes.
 </important>
 
 <important if="you are running shell commands">
