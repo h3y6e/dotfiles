@@ -77,7 +77,7 @@ imagemagick = "7.1.2_31"
 jj = "0.48.0"
 jq = "1.8.2"
 lazygit = "0.68.0"
-lima = "2.3.1"
+lima = "2.3.2"
 "llama.cpp" = { version = "13683", prerelease = true, version_prefix = "b" }
 node = "26.15.1"
 "npm:agent-browser" = "0.45.1"
