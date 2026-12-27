@@ -4,6 +4,14 @@
 
 [settings]
 trusted_config_paths = ["{{ .chezmoi.workingTree }}", "{{ .chezmoi.homeDir }}/ghq"]
+{{- if eq .chezmoi.os "darwin" }}
+
+[settings.github]
+oauth_cache_secure_enclave = {{ output "bioutil" "-c" | regexMatch `[1-9]\d* biometric` }}
+# `security -i` keeps the token out of argv; base64 keeps it on one line.
+oauth_cache_get = "security find-generic-password -s mise-github-oauth -w | base64 -d"
+oauth_cache_set = "base64 | sed 's/^/add-generic-password -U -a mise -s mise-github-oauth -w /' | security -i"
+{{- end }}
 
 [tools]
 {{- if .work }}

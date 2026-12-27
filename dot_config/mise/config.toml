@@ -20,7 +20,6 @@ tool_update.global_auto = true
 
 [settings.github]
 oauth_client_id = "Iv23li0BRcpIK1QX739v"
-oauth_cache_secure_enclave = true
 oauth_export_env = ""
 
 [settings.self_update]
