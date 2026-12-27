@@ -75,7 +75,7 @@ hk = { version = "2.18.0", workflow = "release.yml" }
 imagemagick = "7.1.2_31"
 jj = "0.48.0"
 jq = "1.8.2"
-lazygit = "0.68.0"
+lazygit = "0.69.0"
 lima = "2.3.2"
 "llama.cpp" = { version = "13710", prerelease = true, version_prefix = "b" }
 node = "26.15.1"
