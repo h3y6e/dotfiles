@@ -95,9 +95,6 @@
   "language": "Japanese",
   "sandbox": {
     "enabled": false,
-    "credentials": {
-      "preset": "none"
-    },
     "network": {
       "allowedDomains": [
         "*"
@@ -110,8 +107,12 @@
         "{{ .chezmoi.homeDir }}"
       ]
     },
+    "credentials": {
+      "preset": "none"
+    },
     "enableWeakerNetworkIsolation": true
   },
+  "feedbackDrafts": "off",
   "alwaysThinkingEnabled": true,
   "modelSettings": {
     "claude-fable-5-2": {
@@ -122,13 +123,12 @@
   },
   "tui": "fullscreen",
   "skipWorkflowUsageWarning": true,
+  "claudeMdExcludes": [
+    "{{ .chezmoi.homeDir }}/Downloads/**/CLAUDE.md"
+  ],
   "theme": "auto",
   "preferredNotifChannel": "terminal_bell",
   "switchModelsOnFlag": false,
   "skipAutoPermissionPrompt": true,
-  "disableDeepLinkRegistration": "disable",
-  "feedbackDrafts": "off",
-  "claudeMdExcludes": [
-    "{{ .chezmoi.homeDir }}/Downloads/**/CLAUDE.md"
-  ]
+  "disableDeepLinkRegistration": "disable"
 }
