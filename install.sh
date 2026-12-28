@@ -73,7 +73,7 @@ has() {
 }
 
 # renovate: datasource=github-releases depName=jdx/mise
-mise_version="v2026.12.18"
+mise_version="v2026.12.19"
 # renovate: datasource=github-releases depName=twpayne/chezmoi
 chezmoi="chezmoi@2.75.0"
 
