@@ -63,12 +63,6 @@ autoload -U +X bashcompinit && bashcompinit
 # flutter
 [[ -f "$XDG_CONFIG_HOME/.dart-cli-completion/zsh-config.zsh" ]] && . "$XDG_CONFIG_HOME/.dart-cli-completion/zsh-config.zsh" || true
 
-# gcloud
-if [[ -n "$HOMEBREW_PREFIX" ]] && type gcloud &>/dev/null; then
-  source "${HOMEBREW_PREFIX}/share/google-cloud-sdk/path.zsh.inc"
-  source "${HOMEBREW_PREFIX}/share/google-cloud-sdk/completion.zsh.inc"
-fi
-
 # gh
 type gh &>/dev/null && eval "$(gh completion -s zsh)"
 
