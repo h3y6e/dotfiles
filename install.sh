@@ -75,7 +75,7 @@ has() {
 # renovate: datasource=github-releases depName=jdx/mise
 mise_version="v2026.12.21"
 # renovate: datasource=github-releases depName=twpayne/chezmoi
-chezmoi="chezmoi@2.75.0"
+chezmoi="chezmoi@2.75.1"
 
 install() {
   if ! mise="$(command -v mise)"; then
